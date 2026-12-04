@@ -194,29 +194,137 @@ main nav{
     gap:20px;
 }
 
+
+/* SECTION MOVIES */
+
 .section-movie{
     display: flex;
     justify-content: center;
     padding: 60px 0px;
-    background-color: var(--color-black);
+    background-color: var(--color-gray);
 }
-.section-movie > div{
+.section-movie>  div{
     display: flex;
     flex-direction: column;
     gap: 40px;
 }
 
 .section-movie h2{
-    font-family: var(--font-title);
-    font-size: var( --font-size-h2);
     color: var(--color-foreground);
+    font-size: var( --font-size-h2);
+    font-family: var(--font-title);
     font-weight: 400;
 }
+
 .section-movie h2 span{
     color: var(--color-brand);
 }
+
 .container-movies{
-    display: grid;
+    display: grid; /*Trata o html como tabela*/
     grid-template-columns: repeat(6, max-content);
     gap:20px;
+}
+
+
+/* SECTION DIFFERENTIATORS */
+
+.section-differentiators{
+    background-color: var(--color-black);
+    display: flex;
+    justify-content: center;
+    padding: 80px 0px;
+}
+
+.section-differentiators > div{
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.differentiators-content{
+    margin: 60px 50px;
+}
+.differentiators-content h2{
+
+    color: var(--color-foreground);
+    font-size: var( --font-size-h2);
+    font-family: var(--font-title);
+    font-weight: 400;
+}
+.differentiators-content h2 span{
+    color: var(--color-brand);
+}
+.differentiators-content p{
+    color: var(--color-foreground);
+    font-family: var(--font-body);
+    font-size: var(--font-size-body);
+}
+
+.differentiators-card{
+    background-color: var(--color-gray);
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: center;
+    border-radius: 5px;
+    padding: 30px;
+}
+.differentiators-card h3{
+    color: var(--color-foreground);
+    font-family: var(--font-title);
+    font-size: var(--font-size-h4);
+    font-weight: 400;
+}
+
+.differentiators-card p{
+    color:var(--color-foreground);
+    font-size: var(--font-size-body);
+    font-family: var(--font-body);
+    font-weight: 400;
+    width: 214px;
+    text-align: center;
+}
+
+.differentiators-container{
+    display: grid;
+    grid-template-columns: repeat(4, max-content);
+    gap: 20px;
+}
+
+
+/* SECTION PLANS */
+
+.section-plans{
+    background-color: var(--color-gray);
+    display: flex;
+    justify-content: center;
+    padding: 80px 0px;
+}
+
+.plans-content h2{
+
+    color: var(--color-foreground);
+    font-size: var( --font-size-h2);
+    font-family: var(--font-title);
+    font-weight: 400;
+}
+.plans-content h2 span{
+    color: var(--color-brand);
+}
+.plans-content p{
+    color: var(--color-foreground);
+    font-family: var(--font-body);
+    font-size: var(--font-size-body);
+}
+
+
+/* FOOTER */
+
+footer{
+    padding: 60px 0px;
+    text-align: center;
+    background-color: #000;
+    color: var(--color-foreground);
+    font-family: var(--font-body);
 }
